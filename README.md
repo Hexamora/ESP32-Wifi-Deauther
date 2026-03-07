@@ -87,6 +87,15 @@ Firmware menggunakan project open-source **Noisy Boy** oleh [smoochiee](https://
 
 ---
 
+## Result ESP32 - Wifi Jammer
+<div align="center">
+  <img width="40%" height="555" alt="ESP32 WROOM Pinout Reference" src="https://github.com/Hexamora/ESP32-Wifi-Jammer/blob/9ef2c6a696596140f972cf7445684b66702e55ba/Result_ESP32WROOM_Wifi_Jammer.jpeg" />
+  &nbsp;
+  <img width="40%" height="555" alt="nRF24L01 PA LNA" src="https://github.com/Hexamora/ESP32-Wifi-Jammer/blob/9ef2c6a696596140f972cf7445684b66702e55ba/Result_ESP32DevKit_Wifi_Jammer.jpeg" />
+</div>
+
+---
+
 ## 🚀 Cara Menggunakan
 
 1. Setelah di-flash, ESP32 akan membuat **WiFi Access Point** sendiri
