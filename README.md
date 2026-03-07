@@ -101,7 +101,7 @@ Firmware menggunakan project open-source **Noisy Boy** oleh [smoochiee](https://
 ## 🚀 Cara Menggunakan
 
 1. Setelah di-flash, ESP32 akan membuat **WiFi Access Point** sendiri
-2. Hubungkan HP/laptop ke WiFi ESP32 (cek nama SSID di serial monitor)
+2. Hubungkan HP/laptop ke WiFi ESP32 dengan SSID: Noisyboy dan Pass: madapaka
 3. Buka browser → akses **192.168.4.1**
 4. Gunakan webserver interface untuk mengontrol fitur
 
