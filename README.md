@@ -12,9 +12,20 @@
 | RF Module | NRF24L01 **PA LNA** (dengan antena eksternal) |
 | Koneksi | **Tanpa solder** — menggunakan breadboard + jumper wire |
 | Power | USB 5V → ESP32 (3.3V onboard regulator) |
-| Breadboard |
+| Breadboard | Ukuran minimalnya menggunakan Half Size |
 | Kapasitor *(opsional tapi direkomendasikan)* | 10µF – 100µF di pin VCC NRF24L01 |
 
+  &nbsp;
+
+<div align="center">
+  <img width="48%" height="237" alt="nRF24L01 PA LNA" src="https://github.com/user-attachments/assets/d3895b16-5150-4f4c-8ff7-10ad5655c76d" />
+  &nbsp;
+  <img width="48%" height="655" alt="ESP32 WROOM Pinout Reference" src="https://github.com/user-attachments/assets/98156416-65ef-4b2f-9cf8-99251382c9f1" />
+</div>
+
+
+  &nbsp;
+  
 ---
 
 ## 🔌 Wiring (Tanpa Solder)
