@@ -17,6 +17,11 @@
 
 ---
 
+![image]([https://github.com/user-attachments/assets/xxxx-xxxx](https://github.com/Hexamora/ESP32-Wifi-Jammer/blob/87ec2d90c66150d117e315770c1968c038ab3c25/images/nRF24L01.png))
+
+
+---
+
 ## 🔌 Wiring (Tanpa Solder)
 
 Gunakan **breadboard** dan **kabel jumper male-to-female** untuk menghubungkan NRF24L01 ke ESP32.
