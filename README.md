@@ -89,7 +89,7 @@ Firmware menggunakan project open-source **Noisy Boy** oleh [smoochiee](https://
 
 ---
 
-## Result ESP32 - Wifi Jammer
+## Result ESP32 - Wifi Deauther
 <div align="center">
   <img width="40%" height="555" alt="ESP32 WROOM Pinout Reference" src="https://github.com/Hexamora/ESP32-Wifi-Jammer/blob/9ef2c6a696596140f972cf7445684b66702e55ba/Result_ESP32WROOM_Wifi_Jammer.jpeg" />
   &nbsp;
@@ -109,7 +109,7 @@ Firmware menggunakan project open-source **Noisy Boy** oleh [smoochiee](https://
 
 ## ✨ Fitur (dari firmware Noisy Boy)
 
-- 📶 **Bluetooth Jammer** — set channel yang ingin di-attack
+- 📶 **Bluetooth Deauther** — set channel yang ingin di-attack
 - 📡 **WiFi Deauther** — single target atau deauth all
 - 🔬 **NRF24L01 Experiment Mode** — konfigurasi manual module
 - 📊 **2.4GHz Spectrum Scanner** — scan aktivitas frekuensi
@@ -125,7 +125,7 @@ Firmware menggunakan project open-source **Noisy Boy** oleh [smoochiee](https://
 - BLE: 40 channel
 - WiFi: channel 1–14
 - NRF24L01 **PA LNA** memiliki jangkauan lebih jauh dibanding versi biasa
-- Saat jammer aktif, ESP32 **akan terputus dari WiFi** yang sama (normal)
+- Saat Deauther aktif, ESP32 **akan terputus dari WiFi** yang sama (normal)
 - Tested hingga **10 meter** pada Bluetooth 5.0 dan 5.3
 
 ---
